@@ -1,0 +1,52 @@
+/* PMA public directory and responsive shared navigation. */
+footer .foot a:not(.brand), footer .foot .brand span, footer .foot .brand strong {color:#17241e!important}
+footer .foot a:not(.brand):hover, footer .foot a:not(.brand):focus-visible {color:#17241e!important;text-decoration:underline;text-underline-offset:4px}
+footer .foot p {color:#45564e!important}
+footer .foot, footer .pma-footer, footer .pma-contact-strip {box-sizing:border-box;min-width:0;max-width:100%;overflow-wrap:anywhere}
+footer .foot > *, footer .pma-contact-strip > div {min-width:0}
+footer .pma-contact-strip a {max-width:100%}
+.head .pma-directory-search {grid-column:1/-1;font-weight:700;color:#123c56;text-decoration:underline}
+@media(max-width:600px) {
+  footer .pma-footer, footer .foot {padding-inline:clamp(16px,5vw,24px)}
+}
+@media(max-width:370px) {
+  .head .brand img {width:32px!important;height:32px!important}
+  .head .brand span {font-size:.85rem}
+  .head .brand strong {font-size:.6rem}
+  .head .button {padding-inline:.48rem;white-space:normal;text-align:center}
+  .head .menu summary {padding-inline:.35rem}
+}
+.pma-search-page {margin:0;background:#fbfcfb;color:#17241e;font:1rem/1.55 system-ui,sans-serif}
+.pma-search-page *, .pma-search-page *::before, .pma-search-page *::after {box-sizing:border-box}
+.pma-search-page [hidden] {display:none!important}
+.pma-search-header {display:flex;gap:12px;justify-content:space-between;align-items:center;padding:12px max(16px,calc((100% - 60rem)/2));background:#102831}
+.pma-search-header a {color:white;display:inline-flex;align-items:center;gap:10px}
+.pma-search-main {max-width:60rem;margin:auto;padding:clamp(24px,5vw,64px) 16px}
+.pma-search-main h1 {font-size:clamp(2rem,5vw,3.25rem);line-height:1.15;margin-block:0 .65rem}
+.pma-search-main form {margin-block:24px 16px}
+.pma-search-main label {display:block;font-weight:700;margin-bottom:6px}
+.pma-query-row {display:flex;flex-wrap:wrap;gap:8px}
+.pma-query-row input {flex:1 1 240px;min-width:0;max-width:100%;padding:10px;border:1px solid #687970;background:#fff;font:inherit;color:inherit}
+.pma-query-row button {min-height:44px;padding:8px 14px;border:1px solid #284b42;background:#24473e;color:#fff;font:inherit;cursor:pointer}
+.pma-query-row button[type="button"] {background:#fff;color:#24473e}
+.pma-search-main :focus-visible, .pma-search-header :focus-visible {outline:3px solid #b87500;outline-offset:3px}
+#pma-search-status {color:#40534a}
+#pma-search-results {list-style:none;margin:0;padding:0}
+#pma-search-results li {padding:10px 0;border-top:1px solid #d7dfda}
+#pma-search-results a {display:inline-block;min-height:32px;color:#214d69;font-weight:650;text-underline-offset:3px}
+#pma-search-results small {display:block;color:#40534a}
+.pma-search-page .pma-footer nav a {display:block}
+.pma-search-page .pma-contact-strip a {text-underline-offset:3px}
+@media(min-width:601px){.pma-search-page .pma-footer {margin-inline:auto;max-width:min(100%,1264px)}}
+
+@media(max-width:800px) {
+  .pma-page-media.shell {width:calc(100% - 2rem);margin-inline:auto}
+}
+@media(max-width:370px) {
+  .head {display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.4rem}
+  .head .brand {min-width:0;gap:.3rem}
+  .head .brand img {flex:none}
+  .head .brand span {white-space:normal;overflow-wrap:normal}
+  .head>.button {max-width:6rem;margin-inline-start:0}
+  .head .menu[open]>div {width:min(83vw,440px);min-width:0;padding:1rem;overflow-wrap:anywhere}
+}

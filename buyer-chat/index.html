@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PMA Buyer Support Chat</title><link rel="stylesheet" href="/buyer-chat/chat.css">
+<script defer src="/buyer-chat/chat.js"></script></head>
+<body class="pma-chat-page"><header><a href="/"><img src="/assets/pma-emblem-cutout.png" width="44" height="44" alt=""> Precious Metals Africa</a></header>
+<main>
+<h1>Buyer support chat</h1>
+<p>Choose a topic to reach the appropriate PMA team. This is website chat, not an immediate reply or an external message. Do not send passwords, payment details, or identity documents here.</p>
+<p id="chat-status" role="status">Checking chat availability…</p>
+<form id="chat-start">
+<label for="chat-route">What can we help you with?</label>
+<select id="chat-route" required disabled><option value="">Choose a topic</option></select>
+<button id="chat-start-button" type="submit" disabled>Start chat</button>
+</form>
+<section id="chat-session" hidden>
+<h2>Conversation</h2>
+<ol id="chat-transcript" aria-label="Conversation messages" role="log"></ol>
+<form id="chat-compose">
+<label for="chat-message">Your message</label>
+<textarea id="chat-message" required maxlength="2000" rows="3"></textarea>
+<div class="chat-actions"><button id="chat-send" type="submit">Send message</button><button id="chat-update" type="button">Check for replies</button></div>
+</form>
+<button id="chat-restart" type="button" hidden>Start another chat</button>
+<p id="chat-feedback" role="status"></p>
+</section>
+<noscript>Chat requires JavaScript. The <a href="/buyer-desk/contact.html">contact page</a> is available without it.</noscript>
+<p><a href="/buyer-desk/contact.html">Other ways to contact PMA</a></p>
+</main></body></html>

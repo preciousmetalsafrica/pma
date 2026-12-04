@@ -1,0 +1,50 @@
+@font-face {
+font-family:"proxima-nova";
+src:url("assets/411ca4dc9d71.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:700;font-stretch:normal;
+}
+@font-face {
+font-family:"proxima-nova";
+src:url("assets/b3d3eaec7a48.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:600;font-stretch:normal;
+}
+@font-face {
+font-family:"proxima-nova";
+src:url("assets/62e85108b980.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:400;font-stretch:normal;
+}
+@font-face {
+font-family:"proxima-nova";
+src:url("assets/bbc4b4595350.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:300;font-stretch:normal;
+}
+@font-face {
+font-family:"proxima-nova";
+src:url("assets/2dee49305153.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:500;font-stretch:normal;
+}
+@font-face {
+font-family:"sofia-pro";
+src:url("assets/27972c929b7b.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:700;font-stretch:normal;
+}
+@font-face {
+font-family:"sofia-pro";
+src:url("assets/788588f4acca.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:300;font-stretch:normal;
+}
+@font-face {
+font-family:"sofia-pro";
+src:url("assets/bc05a7c9a4b3.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:500;font-stretch:normal;
+}
+@font-face {
+font-family:"sofia-pro";
+src:url("assets/f7bf2921e967.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:400;font-stretch:normal;
+}
+@font-face {
+font-family:"sofia-pro";
+src:url("assets/d34a8977a987.woff2") format("woff2");
+font-display:swap;font-style:normal;font-weight:600;font-stretch:normal;
+}
